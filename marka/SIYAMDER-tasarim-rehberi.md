@@ -86,6 +86,7 @@ Değerler görsellerden örneklenmiş yaklaşık değerlerdir. `[ONAY BEKLİYOR]
 - Profil ızgarasında kırpılma: ızgara görünümü ortadaki 3:4 alanı gösterir → başlık ve logo üst-alt kenara fazla yaklaşmamalı.
 - Güvenli alan: kenarlardan ~75 px; footer alta ≈ 50 px.
 - Çıktı: PNG (sRGB). Reels/story bu kapsamın dışında; ayrıca istenirse yapılır.
+- **WhatsApp paylaşımı:** dikey 9:16 — 1080×1920 px. Instagram afişinin kopyası değil, aynı kimlikte ayrı bir düzen (konuşmacısız sürüm de olabilir).
 
 ## 6. Şablon Ailesi
 
@@ -214,3 +215,5 @@ Her seri kendi küçük görsel imzasını taşır; yeni tasarımlar seriye sad�
 |---|---|---|
 | 26.11.2026 | Tasarımlar Instagram post formatında; varsayılan 4:5 (1080×1350), gerekirse 1:1 | Kullanıcı |
 | 26.11.2026 | Geri bildirim: koyu petrol zeminli tasarım beğenilmedi (renk/genel hava). Etkinlik afişlerinde krem zemin + konuk odaklı klasik düzen (Yetkinlik Aktarımı tarzı) tercih edilir | Kullanıcı |
+| 28.11.2026 | WhatsApp afişleri 1080×1920 (9:16), Instagram afişinden farklı tasarım | Kullanıcı |
+| 28.11.2026 | Konuk fotoğrafının çerçeve boyutu ve ölçeği istenmedikçe değiştirilmez; kâğıt uçak beyaz ve simetrik çizilir | Kullanıcı |
