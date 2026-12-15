@@ -218,3 +218,5 @@ Her seri kendi küçük görsel imzasını taşır; yeni tasarımlar seriye sad�
 | 28.11.2026 | WhatsApp afişleri 1080×1920 (9:16), Instagram afişinden farklı tasarım | Kullanıcı |
 | 28.11.2026 | Konuk fotoğrafının çerçeve boyutu ve ölçeği istenmedikçe değiştirilmez; kâğıt uçak beyaz ve simetrik çizilir | Kullanıcı |
 | 28.11.2026 | WhatsApp sohbetinde dikey görsel kırpılıyor → grup afişleri 1080×1080 kare; 9:16 yalnızca Durum için | Kullanıcı |
+| 15.12.2026 | Ortak etkinliklerde partner logosu kullanılmayabilir; iş birliği logonun altında küçük, sade bir satırla belirtilir (ör. "LÖSEV iş birliğiyle") | Kullanıcı |
+| 15.12.2026 | İllüstrasyonda tam boy insan figürü beğenilmedi; gönüllülük sahnelerinde "eller" yaklaşımı tercih edilir | Kullanıcı |
