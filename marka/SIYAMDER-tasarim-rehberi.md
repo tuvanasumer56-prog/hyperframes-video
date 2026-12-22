@@ -220,3 +220,4 @@ Her seri kendi küçük görsel imzasını taşır; yeni tasarımlar seriye sad�
 | 28.11.2026 | WhatsApp sohbetinde dikey görsel kırpılıyor → grup afişleri 1080×1080 kare; 9:16 yalnızca Durum için | Kullanıcı |
 | 15.12.2026 | Ortak etkinliklerde partner logosu kullanılmayabilir; iş birliği logonun hemen altında küçük, sade bir rozetle belirtilir (ör. kalpli "LÖSEV iş birliğiyle" hap kutusu). Düz yazı satırı kopuk durduğu için beğenilmedi | Kullanıcı |
 | 15.12.2026 | İnsan figürlü ve el çizimli sahneler beğenilmedi; nesne odaklı sade illüstrasyon (ör. mandalina kasası) tercih edilir | Kullanıcı |
+| 22.12.2026 | İnsan figürü istendiğinde kullanılır (Ders Arkadaşlığı: ders çalışan grup + patenci). Figürler yüzsüz, oranlı (küçük baş, eğimli omuz), çeşitli ten/saç/başörtüsü; kaba blok figür kullanılmaz | Kullanıcı |
